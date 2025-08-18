@@ -12,7 +12,7 @@ Na criação foi usado o padrão Factory Method para fazer as classes, por conta
 = ⚙️Como rodar o sistema e exemplos de uso via  main()
 Na main,declaramos a nossa classe TarefaController e TarefaView e adicionamos um objeto em cada em seguida atribuímos uma tarefa, onde devemos adicionar tipo, título, descrição e o prazo, logo em baixo criamos um for para listar todas as tarefas que já foram atribuídas.
 
-= EX:
+* **EX**
 
 [source,sh]
 ----
