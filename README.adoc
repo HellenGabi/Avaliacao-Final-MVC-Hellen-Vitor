@@ -13,4 +13,7 @@ Na main,declaramos a nossa classe TarefaController e TarefaView e adicionamos um
 
 = EX:
 
+[source,sh]
+----
 controller.adicionarTarefa("Prioridade", "Estudar API", "Se não estudarmos, rodamos", LocalDate.of(2025, 8,19));
+----
