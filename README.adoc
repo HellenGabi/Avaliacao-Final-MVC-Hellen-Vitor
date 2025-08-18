@@ -1,6 +1,7 @@
 = 📝 README 
 
-👩‍💻Hellen Gabriela Scarantti / 🧑‍💻Vitor Eduardo Eleoterio
+👩‍💻Hellen Gabriela Scarantti 
+🧑‍💻Vitor Eduardo Eleoterio
 
 = 📓Qual arquitetura foi escolhida (MVC, MVP ou MVVM)?
 A arquitetura MVC foi a escolhida por conta que já estamos acostumados a usar essa arquitetura. O MVC ajuda muito por conta que separa as partes do projeto, porque cada parte cuida de uma responsabilidade corretamente.
