@@ -8,10 +8,10 @@ import java.time.LocalDate;
 
 public class TarefaFactory {
     public static Tarefa criarTarefa(String tipo, String titulo, String descricao, LocalDate prazo){
-        if (tipo.equals("Prioridadr")){
-            return new TarefaPrioridade(titulo, descricao, prazo);
+        if (tipo.equals("Prioridade")){
+            return new TarefaPrioridade(tipo, titulo, descricao,prazo );
         }else{
-            return new TarefaNormal(titulo,descricao,prazo);
+            return new TarefaNormal(tipo, titulo,descricao,prazo );
         }
     }
 }

@@ -5,7 +5,7 @@ import Model.Tarefa;
 import java.util.ArrayList;
 import java.util.List;
 
-public class TarefaObs{
+public abstract class  TarefaObs{
     private List<TarefaObserver> observer = new ArrayList<>();
 
     public void addObserver (TarefaObserver observers){
@@ -14,4 +14,6 @@ public class TarefaObs{
     public void NotificarObserver(Tarefa tarefa){
         observer.forEach(observer -> observer.notificar(tarefa));
     }
+
+    public abstract void notificar(Tarefa tarefa);
 }
